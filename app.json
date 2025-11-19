@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "uniwind-test",
-    "slug": "uniwind-test",
+    "name": "minimal-uniwind",
+    "slug": "minimal-uniwind",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "uniwind-test",
+    "scheme": "minimal-uniwind",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
