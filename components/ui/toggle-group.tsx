@@ -78,7 +78,7 @@ function ToggleGroupItem({
           props.disabled && 'opacity-50',
           ToggleGroupPrimitive.utils.getIsSelected(value, props.value) && 'bg-accent',
           'min-w-0 shrink-0 rounded-none shadow-none',
-          isFirst && 'rounded-l-md', // Seems like a UNIWIND_BUG that adds a border-r but is removed with rounded-l-2xl or by removing rounded-l-md
+          isFirst && 'rounded-l-md',
           isLast && 'rounded-r-md',
           (context.variant === 'outline' || variant === 'outline') && 'border-l-0',
           (context.variant === 'outline' || variant === 'outline') && isFirst && 'border-l',

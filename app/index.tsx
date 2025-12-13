@@ -69,7 +69,7 @@ export default function ComponentsScreen() {
                 unstable_pressDelay={100}
                 className={cn(
                   'dark:bg-background border-border flex-row justify-between rounded-none border-b-0 pr-3.5 pl-4',
-                  index === 0 && 'rounded-t-lg', // UNIWIND_BUG that adds a gap below, w/o rounded-t-lg or with rounded-t-2xl it is fixed
+                  index === 0 && 'rounded-t-lg',
                   index === data.length - 1 && 'rounded-b-lg border-b'
                 )}>
                 <Text className="text-base font-normal">{item.name}</Text>
